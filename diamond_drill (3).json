@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["MM ", " MM", "MM "], "key": {"M": {"item": "minecraft:cobblestone"}}, "result": {"id": "drillmod:diamond_drill", "count": 1}}

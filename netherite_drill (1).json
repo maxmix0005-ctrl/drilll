@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["MM ", " MM", "MM "], "key": {"M": {"item": "minecraft:iron_ingot"}}, "result": {"id": "drillmod:netherite_drill", "count": 1}}

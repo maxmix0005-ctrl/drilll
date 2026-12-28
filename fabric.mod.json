@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "drillmod",
+  "version": "1.0.0",
+  "name": "Drill Mod",
+  "environment": "*",
+  "mixins": ["drillmod.mixins.json"],
+  "entrypoints": { "main": ["ru.drillmod.DrillMod"] },
+  "depends": { "minecraft": "1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
